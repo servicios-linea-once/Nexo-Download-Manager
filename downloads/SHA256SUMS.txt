@@ -1,0 +1,6 @@
+f48deb886c976ace2f6676fc557e122bc5b5a48921bf0b1483df0de71afbcb6f  NexoDownloadManager-0.1.0-setup.exe
+9f9f00800e658f883f67d40d0270656d65b283672055225569f37520e474782d  NexoDownloadManager-0.1.0-portable.zip
+0e6ad4c07423a8cdcb566ee3bedb4858902f167e5cbcf021a82d52f1741827f0  NexoDownloadManager-0.1.0-x64.zip
+7b40be63cfbf531ed2d46b80a602fb85ed0ecaa2c5c74700b9694271fd9642d6  NexoDownloadManager-0.1.0-android-full-arm64-v8a-dev.apk
+47e1e8bd1c24899bc06862f5101da22db8ce7d59c680d10dae172721e46571d6  ndm-chromium.zip
+1ce169fb1d7fb644efbed809617bb2398ea13741bdabc1f531f575bf9c7f4116  ndm-firefox.xpi

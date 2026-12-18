@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexo Download Manager v0.1.0 — Descarga oficial</title>
+  <meta name="description" content="Descarga Nexo Download Manager v0.1.0 para Windows: instalador oficial, versión portátil y extensiones de navegador. Desarrollado por Servicio Linea Once.">
+  <meta name="theme-color" content="#0066FF">
+  <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="icon" href="./assets/nexo-32.png" type="image/png" sizes="32x32">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Ir al contenido principal</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#inicio">
+        <img class="brand-logo" src="./assets/nexo-128.png" width="36" height="36" alt="Logotipo de Nexo Download Manager">
+        <span class="brand-text">
+          <strong>Nexo Download Manager</strong>
+          <small>Servicio Linea Once</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Secciones principales">
+        <a href="#paquetes">Paquetes</a>
+        <a href="#extensiones">Extensiones</a>
+        <a href="#integridad">Verificación</a>
+      </nav>
+
+      <button type="button" class="theme-btn" id="theme-toggle" aria-label="Cambiar tema visual" aria-pressed="false">
+        <span class="theme-icon" aria-hidden="true">◐</span>
+        <span class="theme-label">Tema</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge-row">
+            <span class="version-pill">v0.1.0</span>
+            <span class="platform-pill">Windows 10 / 11 (x64) · Android 8.0+ (arm64)</span>
+          </div>
+          <h1 id="hero-title">Nexo Download Manager</h1>
+          <p class="hero-lead">
+            Gestor de descargas multi-hilo para Windows y Android con captura directa desde el navegador,
+            descarga rápida de video en un clic, soporte de torrents y edición portátil sin instalación.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="./downloads/NexoDownloadManager-0.1.0-setup.exe" download>
+              <svg class="btn-ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42L11 13.59V4a1 1 0 0 1 1-1Zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z"/>
+              </svg>
+              <span>Windows (.exe)</span>
+              <small>24.32 MB</small>
+            </a>
+            <a class="btn btn-secondary" href="./downloads/NexoDownloadManager-0.1.0-portable.zip" download>
+              <span>Windows Portátil (.zip)</span>
+              <small>30.13 MB</small>
+            </a>
+            <a class="btn btn-secondary" href="./downloads/NexoDownloadManager-0.1.0-android-full-arm64-v8a-dev.apk" download><span>Android (.apk)</span><small>49.52 MB</small></a>
+          </div>
+          <p class="hero-note">
+            ¿Usas Chrome, Edge, Brave o Firefox? <a href="#extensiones">Instala la extensión incluida</a> para capturar enlaces y videos automáticamente.
+          </p>
+        </div>
+
+        <aside class="spec-card" aria-label="Ficha de compilación">
+          <div class="spec-head">
+            <img src="./assets/nexo-256.png" width="56" height="56" alt="">
+            <div>
+              <h2>Compilación oficial</h2>
+              <p>Lista para descargar y ejecutar</p>
+            </div>
+          </div>
+          <dl class="spec-list">
+            <div>
+              <dt>Versión</dt>
+              <dd>v0.1.0 (0.1.0)</dd>
+            </div>
+            <div>
+              <dt>Desarrollador</dt>
+              <dd>Servicio Linea Once</dd>
+            </div>
+            <div>
+              <dt>Plataformas</dt>
+              <dd>Windows 10/11 (x64) y Android 8.0+</dd>
+            </div>
+            <div>
+              <dt>Inicio rápido</dt>
+              <dd>Descarga directa activa por defecto</dd>
+            </div>
+            <div>
+              <dt>Integridad</dt>
+              <dd><a href="#integridad">Sumas SHA-256 incluidas</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="paquetes" aria-labelledby="paquetes-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="paquetes-title">Archivos compilados</h2>
+          <p>Elige el instalador o versión portátil para Windows, el APK instalable para teléfonos Android o las extensiones para tu navegador.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="pkg-table">
+            <thead>
+              <tr>
+                <th scope="col">Paquete</th>
+                <th scope="col">Uso recomendado</th>
+                <th scope="col">Tamaño</th>
+                <th scope="col">SHA-256</th>
+                <th scope="col">Acción</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="pkg-name">Instalador para Windows (.exe)</span><span class="pkg-sub"><code>NexoDownloadManager-0.1.0-setup.exe</code></span></th>
+                <td>Instala la aplicación, accesos directos e integración nativa con navegadores.</td>
+                <td>24.32 MB</td>
+                <td>
+                  <div class="hash-cell">
+                    <code class="hash-short" title="f48deb886c976ace2f6676fc557e122bc5b5a48921bf0b1483df0de71afbcb6f">f48deb886c97...fbcb6f</code>
+                    <button type="button" class="copy-chip" data-copy="f48deb886c976ace2f6676fc557e122bc5b5a48921bf0b1483df0de71afbcb6f" aria-label="Copiar SHA-256 de NexoDownloadManager-0.1.0-setup.exe">Copiar</button>
+                  </div>
+                </td>
+                <td><a class="btn btn-secondary btn-compact" href="./downloads/NexoDownloadManager-0.1.0-setup.exe" download>Descargar</a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="pkg-name">Edición portátil (.zip)</span><span class="pkg-sub"><code>NexoDownloadManager-0.1.0-portable.zip</code></span></th>
+                <td>Descomprime y ejecuta sin instalar; ideal para memorias USB.</td>
+                <td>30.13 MB</td>
+                <td>
+                  <div class="hash-cell">
+                    <code class="hash-short" title="9f9f00800e658f883f67d40d0270656d65b283672055225569f37520e474782d">9f9f00800e65...74782d</code>
+                    <button type="button" class="copy-chip" data-copy="9f9f00800e658f883f67d40d0270656d65b283672055225569f37520e474782d" aria-label="Copiar SHA-256 de NexoDownloadManager-0.1.0-portable.zip">Copiar</button>
+                  </div>
+                </td>
+                <td><a class="btn btn-secondary btn-compact" href="./downloads/NexoDownloadManager-0.1.0-portable.zip" download>Descargar</a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="pkg-name">Paquete de binarios x64 (.zip)</span><span class="pkg-sub"><code>NexoDownloadManager-0.1.0-x64.zip</code></span></th>
+                <td>Todos los ejecutables compilados sin asistente de instalación.</td>
+                <td>30.13 MB</td>
+                <td>
+                  <div class="hash-cell">
+                    <code class="hash-short" title="0e6ad4c07423a8cdcb566ee3bedb4858902f167e5cbcf021a82d52f1741827f0">0e6ad4c07423...1827f0</code>
+                    <button type="button" class="copy-chip" data-copy="0e6ad4c07423a8cdcb566ee3bedb4858902f167e5cbcf021a82d52f1741827f0" aria-label="Copiar SHA-256 de NexoDownloadManager-0.1.0-x64.zip">Copiar</button>
+                  </div>
+                </td>
+                <td><a class="btn btn-secondary btn-compact" href="./downloads/NexoDownloadManager-0.1.0-x64.zip" download>Descargar</a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="pkg-name">Android APK (arm64-v8a)</span><span class="pkg-sub"><code>NexoDownloadManager-0.1.0-android-full-arm64-v8a-dev.apk</code></span></th>
+                <td>APK arm64-v8a firmado localmente para instalar directamente en teléfonos y tablets Android 8.0+.</td>
+                <td>49.52 MB</td>
+                <td>
+                  <div class="hash-cell">
+                    <code class="hash-short" title="7b40be63cfbf531ed2d46b80a602fb85ed0ecaa2c5c74700b9694271fd9642d6">7b40be63cfbf...9642d6</code>
+                    <button type="button" class="copy-chip" data-copy="7b40be63cfbf531ed2d46b80a602fb85ed0ecaa2c5c74700b9694271fd9642d6" aria-label="Copiar SHA-256 de NexoDownloadManager-0.1.0-android-full-arm64-v8a-dev.apk">Copiar</button>
+                  </div>
+                </td>
+                <td><a class="btn btn-secondary btn-compact" href="./downloads/NexoDownloadManager-0.1.0-android-full-arm64-v8a-dev.apk" download>Descargar</a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="pkg-name">Extensión Chromium (.zip)</span><span class="pkg-sub"><code>ndm-chromium.zip</code></span></th>
+                <td>Paquete local para Google Chrome, Microsoft Edge, Brave, Opera y Comet.</td>
+                <td>472.4 KB</td>
+                <td>
+                  <div class="hash-cell">
+                    <code class="hash-short" title="47e1e8bd1c24899bc06862f5101da22db8ce7d59c680d10dae172721e46571d6">47e1e8bd1c24...6571d6</code>
+                    <button type="button" class="copy-chip" data-copy="47e1e8bd1c24899bc06862f5101da22db8ce7d59c680d10dae172721e46571d6" aria-label="Copiar SHA-256 de ndm-chromium.zip">Copiar</button>
+                  </div>
+                </td>
+                <td><a class="btn btn-secondary btn-compact" href="./downloads/ndm-chromium.zip" download>Descargar</a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="pkg-name">Extensión Firefox (.xpi)</span><span class="pkg-sub"><code>ndm-firefox.xpi</code></span></th>
+                <td>Complemento empaquetado para Mozilla Firefox.</td>
+                <td>482.6 KB</td>
+                <td>
+                  <div class="hash-cell">
+                    <code class="hash-short" title="1ce169fb1d7fb644efbed809617bb2398ea13741bdabc1f531f575bf9c7f4116">1ce169fb1d7f...7f4116</code>
+                    <button type="button" class="copy-chip" data-copy="1ce169fb1d7fb644efbed809617bb2398ea13741bdabc1f531f575bf9c7f4116" aria-label="Copiar SHA-256 de ndm-firefox.xpi">Copiar</button>
+                  </div>
+                </td>
+                <td><a class="btn btn-secondary btn-compact" href="./downloads/ndm-firefox.xpi" download>Descargar</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="extensiones" aria-labelledby="ext-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="ext-title">Extensiones de navegador</h2>
+          <p>Al instalar Nexo Download Manager se registra el puente nativo del sistema. Agrega la extensión en tu navegador siguiendo estos pasos.</p>
+        </div>
+
+        <div class="ext-card">
+          <div class="tablist" role="tablist" aria-label="Seleccionar navegador">
+            <button type="button" role="tab" id="tab-chromium" aria-selected="true" aria-controls="panel-chromium" tabindex="0">
+              <img src="./assets/browsers/chrome.svg" width="18" height="18" alt="">
+              <img src="./assets/browsers/edge.svg" width="18" height="18" alt="">
+              <img src="./assets/browsers/brave.svg" width="18" height="18" alt="">
+              <span>Chrome, Edge y Brave</span>
+            </button>
+            <button type="button" role="tab" id="tab-firefox" aria-selected="false" aria-controls="panel-firefox" tabindex="-1">
+              <img src="./assets/browsers/firefox.svg" width="18" height="18" alt="">
+              <span>Mozilla Firefox</span>
+            </button>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-chromium" aria-labelledby="tab-chromium">
+            <div class="panel-top">
+              <div>
+                <h3>Instalación local para navegadores Chromium</h3>
+                <p>Descarga el archivo comprimido, descomprímelo en una carpeta fija y cárgalo en el administrador de extensiones.</p>
+              </div>
+              <a class="btn btn-primary btn-compact" href="./downloads/ndm-chromium.zip" download>
+                Descargar ndm-chromium.zip (472.4 KB)
+              </a>
+            </div>
+            <ol class="steps-list">
+              <li>
+                <strong>Descarga y descomprime</strong>
+                <span>Extrae <code>ndm-chromium.zip</code> en una carpeta permanente (por ejemplo <code>C:\NexoExtension</code>) o usa la carpeta <code>extension\chromium</code> creada por el instalador.</span>
+              </li>
+              <li>
+                <strong>Abre las extensiones y activa Modo de desarrollador</strong>
+                <span>Ingresa en <button type="button" class="copy-chip" data-copy="chrome://extensions">chrome://extensions</button> o <button type="button" class="copy-chip" data-copy="edge://extensions">edge://extensions</button> y habilita el interruptor superior derecho.</span>
+              </li>
+              <li>
+                <strong>Carga la carpeta descomprimida</strong>
+                <span>Pulsa <strong>Cargar descomprimida</strong> y selecciona la carpeta que contiene el archivo <code>manifest.json</code>.</span>
+              </li>
+            </ol>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-firefox" aria-labelledby="tab-firefox" hidden>
+            <div class="panel-top">
+              <div>
+                <h3>Instalación en Mozilla Firefox</h3>
+                <p>Mientras la extensión espera firma oficial en Mozilla Add-ons (AMO), puedes cargarla como complemento temporal para probar todas las funciones.</p>
+              </div>
+              <a class="btn btn-primary btn-compact" href="./downloads/ndm-firefox.xpi" download>
+                Descargar ndm-firefox.xpi (482.6 KB)
+              </a>
+            </div>
+            <ol class="steps-list">
+              <li>
+                <strong>Descarga el complemento</strong>
+                <span>Guarda el archivo <code>ndm-firefox.xpi</code> (también incluido dentro de la carpeta <code>extension\</code> tras instalar la aplicación).</span>
+              </li>
+              <li>
+                <strong>Abre la depuración de Firefox</strong>
+                <span>Copia y abre <button type="button" class="copy-chip" data-copy="about:debugging#/runtime/this-firefox">about:debugging#/runtime/this-firefox</button> en la barra de direcciones.</span>
+              </li>
+              <li>
+                <strong>Carga el archivo temporal</strong>
+                <span>Haz clic en <strong>Cargar complemento temporal...</strong> y elige <code>ndm-firefox.xpi</code>.</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        
+        <div class="android-card" id="android">
+          <div class="panel-top">
+            <div>
+              <h3>Instalación en Android (arm64-v8a)</h3>
+              <p>Descarga el archivo APK e instálalo directamente en tu teléfono Android 8.0 o superior. Incluye el motor completo con firma local instalable.</p>
+            </div>
+            <a class="btn btn-primary btn-compact" href="./downloads/NexoDownloadManager-0.1.0-android-full-arm64-v8a-dev.apk" download>Descargar Android APK (49.52 MB)</a>
+          </div>
+          <ol class="steps-list">
+            <li><strong>Descarga el APK</strong><span>Pulsa el botón superior para descargar <code>NexoDownloadManager-0.1.0-android-full-arm64-v8a-dev.apk</code> en tu dispositivo móvil.</span></li>
+            <li><strong>Permite orígenes desconocidos</strong><span>Si Android lo solicita, habilita "Instalar apps desconocidas" para tu navegador o gestor de archivos.</span></li>
+            <li><strong>Toca Instalar</strong><span>Abre el APK descargado y confirma la instalación.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="integridad" aria-labelledby="hash-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="hash-title">Verificación de integridad (SHA-256)</h2>
+          <p>Comprueba que el archivo descargado coincide exactamente con la compilación publicada.</p>
+        </div>
+
+        <div class="hash-panel">
+          <div class="hash-toolbar">
+            <span>Archivo de firmas: <code>SHA256SUMS.txt</code></span>
+            <div class="hash-actions">
+              <button type="button" class="btn btn-secondary btn-compact" data-copy="Get-FileHash .\NexoDownloadManager-0.1.0-setup.exe -Algorithm SHA256">
+                Copiar comando PowerShell
+              </button>
+              <a class="btn btn-secondary btn-compact" href="./downloads/SHA256SUMS.txt" download>
+                Descargar SHA256SUMS.txt
+              </a>
+            </div>
+          </div>
+          <pre class="hash-box" tabindex="0"><code>f48deb886c976ace2f6676fc557e122bc5b5a48921bf0b1483df0de71afbcb6f  NexoDownloadManager-0.1.0-setup.exe
+9f9f00800e658f883f67d40d0270656d65b283672055225569f37520e474782d  NexoDownloadManager-0.1.0-portable.zip
+0e6ad4c07423a8cdcb566ee3bedb4858902f167e5cbcf021a82d52f1741827f0  NexoDownloadManager-0.1.0-x64.zip
+7b40be63cfbf531ed2d46b80a602fb85ed0ecaa2c5c74700b9694271fd9642d6  NexoDownloadManager-0.1.0-android-full-arm64-v8a-dev.apk
+47e1e8bd1c24899bc06862f5101da22db8ce7d59c680d10dae172721e46571d6  ndm-chromium.zip
+1ce169fb1d7fb644efbed809617bb2398ea13741bdabc1f531f575bf9c7f4116  ndm-firefox.xpi</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>Nexo Download Manager v0.1.0</strong> — Desarrollado por Servicio Linea Once.</p>
+      <p>Portal estático generado para distribución de compilados oficiales.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
